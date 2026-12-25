@@ -1,0 +1,15 @@
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+.build/
+*.ipa
+*.xcarchive
+*.mobileprovision
+*.p12
+.swiftpm/
+.venv/
+__pycache__/
+Signing.local.xcconfig
+Volna-*.zip

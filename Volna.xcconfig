@@ -1,0 +1,24 @@
+PRODUCT_NAME = Volna
+PRODUCT_BUNDLE_IDENTIFIER = dev.personal.volna
+CODE_SIGN_STYLE = Automatic
+CURRENT_PROJECT_VERSION = 1
+MARKETING_VERSION = 0.1.0
+IPHONEOS_DEPLOYMENT_TARGET = 17.0
+SUPPORTED_PLATFORMS = iphoneos iphonesimulator
+SUPPORTS_MACCATALYST = NO
+TARGETED_DEVICE_FAMILY = 1
+ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon
+GENERATE_INFOPLIST_FILE = YES
+INFOPLIST_KEY_CFBundleDisplayName = Волна
+INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES
+INFOPLIST_KEY_UILaunchScreen_Generation = YES
+INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
+INFOPLIST_KEY_NSCameraUsageDescription = Камера нужна для фото и видеосвязи на открытом сайте.
+INFOPLIST_KEY_NSMicrophoneUsageDescription = Микрофон нужен для голосовых сообщений и звонков на открытом сайте.
+INFOPLIST_KEY_NSPhotoLibraryUsageDescription = Доступ нужен для отправки выбранных фотографий на сайт.
+SWIFT_VERSION = 5.0
+SWIFT_OBJC_BRIDGING_HEADER = Volna/Bridge.h
+ENABLE_USER_SCRIPT_SANDBOXING = NO
+LIBRARY_SEARCH_PATHS = $(inherited) "$(DERIVED_FILE_DIR)/VolnaGo"
+OTHER_LDFLAGS = $(inherited) -lVolna -lresolv -framework Security -framework CoreFoundation -framework SystemConfiguration
+#include? "Signing.local.xcconfig"
